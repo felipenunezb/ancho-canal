@@ -1,0 +1,5 @@
+{
+  "name": "Canal Section Calculator",
+  "description": "Calculate equally spaced sections and center points for canal widths with visual representation.",
+  "requestFramePermissions": []
+}
